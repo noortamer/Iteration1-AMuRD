@@ -1,0 +1,19 @@
+**Solution:**
+
+The dataset provides detailed information about the product inventory in the store. The total number of unique products is 192, indicating the range of products available for sale. The top 3 brands are 'علبه', 'بيبسى', and 'مياه', which indicates the most popular brands in the store. This information can be beneficial for the store to focus on promoting these brands.
+
+The category distribution also reveals the most sold categories of products, which are soft drinks and juices, dairy and eggs, chips and crackers, bakery and biscuits and cakes. This information is crucial for the store to maintain adequate stock in these categories. 
+
+Finally, the language distribution shows that the store caters to a mixed audience, with Arabic as the most commonly used language, followed by English and mixed. 
+
+The store can use this data to optimize its operations, understand its audience better, and make informed decisions about inventory management and promotional strategies.
+
+**Follow-up Exercise:**
+
+Explain how you would analyze the distribution of the product categories in the store in more detail.
+
+**Solution:**
+
+To analyze the distribution of product categories in the store, I would first identify the total number of products in each category. For example, I would count the total number of soft drinks, dairy products, chips and crackers, bakery items, and biscuits and cakes. 
+
+Once I have this information, I would calculate the percentage of each category relative to the total number of products in the store. This would allow me to identify the categories that are most popular and the
